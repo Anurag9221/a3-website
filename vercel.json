@@ -1,0 +1,100 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/privacy/udhaar",
+      "destination": "/privacy/udhaarkhata",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/udhaar/",
+      "destination": "/privacy/udhaarkhata",
+      "permanent": true
+    },
+    {
+      "source": "/farmdiary",
+      "destination": "/privacy/farmdiary",
+      "permanent": true
+    },
+    {
+      "source": "/udhaarkhata",
+      "destination": "/privacy/udhaarkhata",
+      "permanent": true
+    },
+    {
+      "source": "/gascylinder",
+      "destination": "/privacy/gascylinder",
+      "permanent": true
+    },
+    {
+      "source": "/billdue",
+      "destination": "/privacy/billdue",
+      "permanent": true
+    },
+    {
+      "source": "/kiranalist",
+      "destination": "/privacy/kiranalist",
+      "permanent": true
+    },
+    {
+      "source": "/sipcalc",
+      "destination": "/privacy/sipcalc",
+      "permanent": true
+    },
+    {
+      "source": "/warrantylocker",
+      "destination": "/privacy/warrantylocker",
+      "permanent": true
+    },
+    {
+      "source": "/bijlibill",
+      "destination": "/privacy/bijlibill",
+      "permanent": true
+    },
+    {
+      "source": "/whistle-counter",
+      "destination": "/privacy/whistle-counter",
+      "permanent": true
+    },
+    {
+      "source": "/messbook",
+      "destination": "/privacy/messbook",
+      "permanent": true
+    },
+    {
+      "source": "/herdbook",
+      "destination": "/privacy/herdbook",
+      "permanent": true
+    },
+    {
+      "source": "/milklog",
+      "destination": "/privacy/milklog",
+      "permanent": true
+    },
+    {
+      "source": "/schoolvan",
+      "destination": "/privacy/schoolvan",
+      "permanent": true
+    },
+    {
+      "source": "/presslog",
+      "destination": "/privacy/presslog",
+      "permanent": true
+    },
+    {
+      "source": "/maidlog",
+      "destination": "/privacy/maidlog",
+      "permanent": true
+    },
+    {
+      "source": "/rationcard",
+      "destination": "/privacy/rationcard",
+      "permanent": true
+    },
+    {
+      "source": "/udhaar",
+      "destination": "/privacy/udhaarkhata",
+      "permanent": true
+    }
+  ]
+}
